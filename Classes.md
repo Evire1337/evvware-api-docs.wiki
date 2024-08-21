@@ -144,21 +144,21 @@ Functions
 
 ## weapon_base_gun : class
 Functions
-- `:origin()`
-- `:ammo()`
-- `:next_primary_attack()`
-- `:is_grenade()`
-- `:is_pin_pulled()`
-- `:is_melee()`
-- `:can_fire()`
-- `:get_index()`
-- `:get_client_class()`
-- `:get_weapon_id()`
-- `:get_throw_time()`
-- `:get_netvar_int(string table, string prop)`
-- `:get_netvar_float(string table, string prop)`
-- `:get_netvar_bool(string table, string prop)`
-- `:get_netvar_vector(string table, string prop)`
+- `:origin()` -> returns vector3
+- `:ammo()` -> returns int
+- `:next_primary_attack()` -> returns float
+- `:is_grenade()` -> returns bool
+- `:is_pin_pulled()` -> returns bool
+- `:is_melee()` -> returns bool
+- `:can_fire()` -> returns bool
+- `:get_index()` -> returns int
+- `:get_client_class()` -> returns client_class
+- `:get_weapon_id()` -> returns int
+- `:get_throw_time()` -> returns float
+- `:get_netvar_int(string table, string prop)` -> returns int
+- `:get_netvar_float(string table, string prop)` -> returns int
+- `:get_netvar_bool(string table, string prop)` -> returns int
+- `:get_netvar_vector(string table, string prop)` -> returns vector3
 - `:set_netvar_int(string table, string prop, int value)`
 - `:set_netvar_float(string table, string prop, float value)`
 - `:set_netvar_bool(string table, string prop, bool value)`
