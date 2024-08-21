@@ -39,6 +39,14 @@ Values
 
 ## game_event : class
 Functions
+- `.get_name()`
+- `.get_int(string key_value)`
+- `.get_float(string key_value)`
+- `.get_bool(string key_value)`
+- `.get_string(string key_value)`
+
+## con_var : class
+Functions
 - `.get_string()`
 - `.get_int()`
 - `.get_float()`
@@ -46,7 +54,6 @@ Functions
 - `.set_int(int value)`
 - `.set_float(float value)`
 
-## con_var : class
 ## client_class : structure
 ## vector3 : class
 ## vector2 : class
