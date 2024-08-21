@@ -39,20 +39,20 @@ Values
 
 ## game_event : class
 Functions
-- `.get_name()`
-- `.get_int(string key_value)`
-- `.get_float(string key_value)`
-- `.get_bool(string key_value)`
-- `.get_string(string key_value)`
+- `:get_name()`
+- `:get_int(string key_value)`
+- `:get_float(string key_value)`
+- `:get_bool(string key_value)`
+- `:get_string(string key_value)`
 
 ## con_var : class
 Functions
-- `.get_string()`
-- `.get_int()`
-- `.get_float()`
-- `.set_string(string value)`
-- `.set_int(int value)`
-- `.set_float(float value)`
+- `:get_string()`
+- `:get_int()`
+- `:get_float()`
+- `:set_string(string value)`
+- `:set_int(int value)`
+- `:set_float(float value)`
 
 ## client_class : structure
 Values
@@ -69,14 +69,14 @@ Values
 - `.z`
 
 Functions
-- `.length()`
-- `.length_2d()`
-- `.length_sqr()`
-- `.normalize()`
-- `.distance(vector3 value)`
-- `.distance_sqr(vector3 value)`
-- `.dot(vector3 value)`
-- `.is_zero(float value)`
+- `:length()`
+- `:length_2d()`
+- `:length_sqr()`
+- `:normalize()`
+- `:distance(vector3 value)`
+- `:distance_sqr(vector3 value)`
+- `:dot(vector3 value)`
+- `:is_zero(float value)`
 
 ## vector2 : class
 Initialization
@@ -87,14 +87,34 @@ Values
 - `.y`
 
 Functions
-- `.length()`
-- `.length_sqr()`
-- `.distance(vector3 value)`
-- `.distance_sqr(vector3 value)`
-- `.dot(vector3 value)`
-- `.is_zero(float value)`
+- `:length()`
+- `:length_sqr()`
+- `:distance(vector3 value)`
+- `:distance_sqr(vector3 value)`
+- `:dot(vector3 value)`
+- `:is_zero(float value)`
 
 ## base_entity : class
+Functions
+- `.origin()`
+- `.length_sqr()`
+- `.distance()`
+- `.distance_sqr()`
+- `.dot()`
+- `.is_zero()`
+- `.length()`
+- `.length_sqr()`
+- `.distance()`
+- `.distance_sqr()`
+- `.dot()`
+- `.is_zero()`
+- `.length()`
+- `.length_sqr()`
+- `.distance()`
+- `.distance_sqr()`
+- `.dot()`
+- `.is_zero()`
+
 ## cs_player : class
 ## weapon_base_gun : class
 ## client_frame_stage : enum
