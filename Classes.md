@@ -64,35 +64,35 @@ Initialization
 - `.new(float x, float y, float z)`
 
 Values
-- `.x`
-- `.y`
-- `.z`
+- `.x` -> returns float
+- `.y` -> returns float
+- `.z` -> returns float
 
 Functions
-- `:length()`
-- `:length_2d()`
-- `:length_sqr()`
-- `:normalize()`
-- `:distance(vector3 value)`
-- `:distance_sqr(vector3 value)`
-- `:dot(vector3 value)`
-- `:is_zero(float value)`
+- `:length()` -> returns float
+- `:length_2d()` -> returns float
+- `:length_sqr()` -> returns float
+- `:normalize()` -> returns float
+- `:distance(vector3 value)` -> returns float
+- `:distance_sqr(vector3 value)` -> returns float
+- `:dot(vector3 value)` -> returns float
+- `:is_zero(float value)` -> returns bool
 
 ## vector2 : class
 Initialization
 - `.new(float x, float y)`
 
 Values
-- `.x`
-- `.y`
+- `.x` -> returns float
+- `.y` -> returns float
 
 Functions
-- `:length()`
-- `:length_sqr()`
-- `:distance(vector3 value)`
-- `:distance_sqr(vector3 value)`
-- `:dot(vector3 value)`
-- `:is_zero(float value)`
+- `:length()` -> returns float
+- `:length_sqr()` -> returns float
+- `:distance(vector3 value)` -> returns float
+- `:distance_sqr(vector3 value)` -> returns float
+- `:dot(vector3 value)` -> returns float
+- `:is_zero(float value)` -> returns bool
 
 ## base_entity : class
 Functions
