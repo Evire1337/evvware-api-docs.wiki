@@ -57,81 +57,81 @@
 
 
 ## Esp
-"esp.crosshair" -> bool
-"esp.crosshair_outline" -> bool
-"esp.drop_weapons_name" -> bool
-"esp.drop_weapons_box" -> bool
-"esp.watermark" -> bool
-"esp.viewmodel_enabled" -> bool
-"esp.screen_fov" -> bool
-"esp.aspect_ratio" -> bool
-"esp.bullet_tracer" -> bool
-"esp.bullet_impacts" -> bool
-"esp.world_color" -> bool
-"esp.particle_emitter" -> bool
-"esp.indicators" -> bool
-"esp.bomb_timer" -> bool
-"esp.fog_enable" -> bool
-"esp.auto_knife_range" -> bool
-"esp.draw_throwed_grenades" -> bool
-"esp.grenade_trajectory" -> bool
-"esp.static_legs" -> bool
-"esp.draw_hitmarkers" -> bool
-"esp.custom_skyboxes" -> bool
+- `"esp.crosshair"` -> bool
+- `"esp.crosshair_outline"` -> bool
+- `"esp.drop_weapons_name"` -> bool
+- `"esp.drop_weapons_box"` -> bool
+- `"esp.watermark"` -> bool
+- `"esp.viewmodel_enabled"` -> bool
+- `"esp.screen_fov"` -> bool
+- `"esp.aspect_ratio"` -> bool
+- `"esp.bullet_tracer"` -> bool
+- `"esp.bullet_impacts"` -> bool
+- `"esp.world_color"` -> bool
+- `"esp.particle_emitter"` -> bool
+- `"esp.indicators"` -> bool
+- `"esp.bomb_timer"` -> bool
+- `"esp.fog_enable"` -> bool
+- `"esp.auto_knife_range"` -> bool
+- `"esp.draw_throwed_grenades"` -> bool
+- `"esp.grenade_trajectory"` -> bool
+- `"esp.static_legs"` -> bool
+- `"esp.draw_hitmarkers"` -> bool
+- `"esp.custom_skyboxes"` -> bool
 
-"esp.crosshair_type" -> int
-"esp.viewmodel" -> int
-"esp.viewmodel_fov" -> int
-"esp.skybox_list" -> int
-"esp.fog_distance" -> int
-"esp.mouse_controller_position_x" -> int
-"esp.mouse_controller_position_y" -> int
+- `"esp.crosshair_type"` -> int
+- `"esp.viewmodel"` -> int
+- `"esp.viewmodel_fov"` -> int
+- `"esp.skybox_list"` -> int
+- `"esp.fog_distance"` -> int
+- `"esp.mouse_controller_position_x"` -> int
+- `"esp.mouse_controller_position_y"` -> int
 
-"esp.viewmodel_x" -> float
-"esp.viewmodel_y" -> float
-"esp.viewmodel_z" -> float
-"esp.aspect_ratio_value" -> float
+- `"esp.viewmodel_x"` -> float
+- `"esp.viewmodel_y"` -> float
+- `"esp.viewmodel_z"` -> float
+- `"esp.aspect_ratio_value"` -> float
 
 
 
 ## Chams
-"chams.hands" -> bool
+- `"chams.hands"` -> bool
 
-"chams.chams_type" -> int
+- `"chams.chams_type"` -> int
 
 
 ## Removals
-"removals.no_recoil" -> bool
-"removals.no_vis_recoil" -> bool
-"removals.no_flash" -> bool
-"removals.no_smoke" -> bool
-"removals.no_scope" -> bool
+- `"removals.no_recoil"` -> bool
+- `"removals.no_vis_recoil"` -> bool
+- `"removals.no_flash"` -> bool
+- `"removals.no_smoke"` -> bool
+- `"removals.no_scope"` -> bool
 
 
 
 
 ## Colors
-setup_item(&config_vars->colors.esp_crosshair, Color::White, XorStr("colors.esp_crosshair"));
-setup_item(&config_vars->colors.esp_drop_weapons_box, Color::White, XorStr("colors.esp_drop_weapons_box"));
-setup_item(&config_vars->colors.esp_drop_weapons_name, Color::White, XorStr("colors.esp_drop_weapons_name"));
-setup_item(&config_vars->colors.esp_bullet_tracer, Color::White, XorStr("colors.esp_bullet_tracer"));
-setup_item(&config_vars->colors.esp_bullet_impacts, Color::White, XorStr("colors.esp_bullet_impacts"));
-setup_item(&config_vars->colors.esp_world_color, Color::White, XorStr("colors.esp_world_color"));
-setup_item(&config_vars->colors.fog, Color::White, XorStr("colors.fog"));
-setup_item(&config_vars->colors.auto_knife_range, Color::White, XorStr("colors.auto_knife_range"));
-setup_item(&config_vars->colors.draw_throwed_grenades, Color::White, XorStr("colors.draw_throwed_grenades"));
-setup_item(&config_vars->colors.grenade_trajectory, Color::White, XorStr("colors.grenade_trajectory"));
-setup_item(&config_vars->colors.draw_hitmarkers, Color::White, XorStr("colors.draw_hitmarkers"));
+- `"colors.esp_crosshair"`
+- `"colors.esp_drop_weapons_box"`
+- `"colors.esp_drop_weapons_name"`
+- `"colors.esp_bullet_tracer"`
+- `"colors.esp_bullet_impacts"`
+- `"colors.esp_world_color"`
+- `"colors.fog"`
+- `"colors.auto_knife_range"`
+- `"colors.draw_throwed_grenades"`
+- `"colors.grenade_trajectory"`
+- `"colors.draw_hitmarkers"`
 
 
 ## Binds
-setup_item(&config_vars->binds.thirdperson, c_key_bind(toggle), XorStr("binds.thirdperson"));
-setup_item(&config_vars->binds.min_damage, c_key_bind(toggle), XorStr("binds.min_damage"));
-setup_item(&config_vars->binds.body_aim, c_key_bind(toggle), XorStr("binds.body_aim"));
-setup_item(&config_vars->binds.fakeduck, c_key_bind(toggle), XorStr("binds.fakeduck"));
-setup_item(&config_vars->binds.antiaim_flip, c_key_bind(toggle), XorStr("binds.antiaim_flip"));
-setup_item(&config_vars->binds.ping_spike, c_key_bind(toggle), XorStr("binds.ping_spike"));
-setup_item(&config_vars->binds.double_tap, c_key_bind(toggle), XorStr("binds.double_tap"));
-setup_item(&config_vars->binds.manual_left, c_key_bind(toggle), XorStr("binds.manual_left"));
-setup_item(&config_vars->binds.manual_right, c_key_bind(toggle), XorStr("binds.manual_right"));
-setup_item(&config_vars->binds.manual_back, c_key_bind(toggle), XorStr("binds.manual_back"));
+- `"binds.thirdperson"`
+- `"binds.min_damage"`
+- `"binds.body_aim"`
+- `"binds.fakeduck"`
+- `"binds.antiaim_flip"`
+- `"binds.ping_spike"`
+- `"binds.double_tap"`
+- `"binds.manual_left"`
+- `"binds.manual_right"`
+- `"binds.manual_back"`
