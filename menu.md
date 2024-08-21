@@ -1,12 +1,12 @@
-`add_checkbox(string text, bool variable)`
+`add_checkbox(string text, bool variable)` -> returns bool
 
-`add_slider_float(string text, float variable, float min, float max)`
+`add_slider_float(string text, float variable, float min, float max)` -> returns float
 
-`add_slider_int(string text, int variable, int min, int max)`
+`add_slider_int(string text, int variable, int min, int max)` -> returns int
 
-`add_dropdown(string text, int variable, string items)`
+`add_dropdown(string text, int variable, string items)` -> returns int
 
-`add_button(string text, vector2 size)`
+`add_button(string text, vector2 size)` -> returns bool
 
 `add_text(string text)`
 
