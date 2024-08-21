@@ -16,9 +16,9 @@
 
 - `pre_create_move` & `create_move` -> [usercmd](https://github.com/Evire1337/evvware-api-docs/wiki/Classes#usercmd--class) ( example: local function on_function(cmd) )
 
-- `pre_frame_stage_notify` & `frame_stage_notify` -> [client_frame_stage](https://github.com/Evire1337/evvware-api-docs/wiki/Classes#usercmd--class) ( example: local function on_function(stage) )
+- `pre_frame_stage_notify` & `frame_stage_notify` -> [client_frame_stage](https://github.com/Evire1337/evvware-api-docs/wiki/Classes#client_frame_stage--enum) ( example: local function on_function(stage) )
 
-- `game_event_listener` -> [game_event](https://github.com/Evire1337/evvware-api-docs/wiki/Classes#usercmd--class) ( example: local function on_function(event) )
+- `game_event_listener` -> [game_event](https://github.com/Evire1337/evvware-api-docs/wiki/Classes#game_event--class) ( example: local function on_function(event) )
 
 - `menu_render` -> nothing ( example: local function on_function() )
 
