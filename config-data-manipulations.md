@@ -111,27 +111,27 @@
 
 
 ## Colors
-- `"colors.esp_crosshair"`
-- `"colors.esp_drop_weapons_box"`
-- `"colors.esp_drop_weapons_name"`
-- `"colors.esp_bullet_tracer"`
-- `"colors.esp_bullet_impacts"`
-- `"colors.esp_world_color"`
-- `"colors.fog"`
-- `"colors.auto_knife_range"`
-- `"colors.draw_throwed_grenades"`
-- `"colors.grenade_trajectory"`
-- `"colors.draw_hitmarkers"`
+- `"colors.esp_crosshair"` -> color
+- `"colors.esp_drop_weapons_box"` -> color
+- `"colors.esp_drop_weapons_name"` -> color
+- `"colors.esp_bullet_tracer"` -> color
+- `"colors.esp_bullet_impacts"` -> color
+- `"colors.esp_world_color"` -> color
+- `"colors.fog"` -> color
+- `"colors.auto_knife_range"` -> color
+- `"colors.draw_throwed_grenades"` -> color
+- `"colors.grenade_trajectory"` -> color
+- `"colors.draw_hitmarkers"` -> color
 
 
 ## Binds
-- `"binds.thirdperson"`
-- `"binds.min_damage"`
-- `"binds.body_aim"`
-- `"binds.fakeduck"`
-- `"binds.antiaim_flip"`
-- `"binds.ping_spike"`
-- `"binds.double_tap"`
-- `"binds.manual_left"`
-- `"binds.manual_right"`
-- `"binds.manual_back"`
+- `"binds.thirdperson"` -> binds structure (currently no exists)
+- `"binds.min_damage"` -> binds structure (currently no exists)
+- `"binds.body_aim"` -> binds structure (currently no exists)
+- `"binds.fakeduck"` -> binds structure (currently no exists)
+- `"binds.antiaim_flip"` -> binds structure (currently no exists)
+- `"binds.ping_spike"` -> binds structure (currently no exists)
+- `"binds.double_tap"` -> binds structure (currently no exists)
+- `"binds.manual_left"` -> binds structure (currently no exists)
+- `"binds.manual_right"` -> binds structure (currently no exists)
+- `"binds.manual_back"` -> binds structure (currently no exists)
