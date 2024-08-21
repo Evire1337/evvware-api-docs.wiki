@@ -2,7 +2,7 @@
 
 - ## [client](https://github.com/Evire1337/evvware-api-docs/wiki/client)
 - ## [entities](https://github.com/Evire1337/evvware-api-docs/wiki/entities)
-- ## [globalvars]()
+- ## [globalvars](https://github.com/Evire1337/evvware-api-docs/wiki/globalvars)
 - ## [engine]()
 - ## [menu]()
 - ## [config]()
