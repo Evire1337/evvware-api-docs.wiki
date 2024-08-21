@@ -12,3 +12,15 @@
 
 - `paint_traverse` -> after original call & after esp
 
+## Function arguments
+
+- `pre_create_move` & `create_move` -> cmd ( example: local function on_function(cmd) )
+
+- `pre_frame_stage_notify` & `frame_stage_notify` -> client_frame_stage ( example: local function on_function(stage) )
+
+- `game_event_listener` -> game_event ( example: local function on_function(event) )
+
+- `menu_render` -> nothing ( example: local function on_function() )
+
+- `paint_traverse` -> nothing ( example: local function on_function() )
+
