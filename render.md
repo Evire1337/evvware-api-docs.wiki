@@ -8,12 +8,12 @@
 
 `line(int x0, int y0, int x1, int y1, color col)`
 
-`create_font(std::string name, int tall, int weight, int blur, int scanlines, int flags)`
+`create_font(std::string name, int tall, int weight, int blur, int scanlines, int flags)` -> returns font_class
 
-`get_bbox(base_entity entity)`
+`get_bbox(base_entity entity)` -> returns rect structure
 
-`get_player_bbox(cs_player player)`
+`get_player_bbox(cs_player player)` -> returns rect structure
 
-`get_text_size(font_class font, string text)`
+`get_text_size(font_class font, string text)` -> returns vector2
 
-`world2screen(vector3 in, vector3 out)`
+`world2screen(vector3 in, vector3 out)` -> returns vector2
