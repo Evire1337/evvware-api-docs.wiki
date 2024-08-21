@@ -9,6 +9,23 @@ Values
 - `.a`
 
 ## usercmd : class
+Values
+- `.command_number`
+- `.tickcount`
+- `.viewangles`
+- `.forwardmove`
+- `.sidemove`
+- `.upmove`
+- `.buttons`
+- `.impulse`
+- `.weaponselect`
+- `.weaponsubtype`
+- `.random_seed`
+- `.mousedx`
+- `.mousedy`
+- `.hasbeenpredicted`
+
+
 ## player_info : structure
 ## game_event : class
 ## con_var : class
