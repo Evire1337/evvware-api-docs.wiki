@@ -55,7 +55,29 @@ Functions
 - `.set_float(float value)`
 
 ## client_class : structure
+Values
+- `.class_id`
+- `.name`
+
 ## vector3 : class
+Initialization
+- `.new(float x, float y, float z)`
+
+Values
+- `.x`
+- `.y`
+- `.z`
+
+Functions
+- `.length()`
+- `.length_2d()`
+- `.length_sqr()`
+- `.normalize(string value)`
+- `.distance(vector3 value)`
+- `.distance_sqr(vector3 value)`
+- `.dot(vector3 value)`
+- `.is_zero(float value)`
+
 ## vector2 : class
 ## base_entity : class
 ## cs_player : class
