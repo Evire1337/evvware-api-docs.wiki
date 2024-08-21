@@ -39,25 +39,25 @@ Values
 
 ## game_event : class
 Functions
-- `:get_name()` -> returns bool
-- `:get_int(string key_value)` -> returns bool
-- `:get_float(string key_value)` -> returns bool
+- `:get_name()` -> returns char* | use tostring() to get string
+- `:get_int(string key_value)` -> returns int
+- `:get_float(string key_value)` -> returns float
 - `:get_bool(string key_value)` -> returns bool
-- `:get_string(string key_value)` -> returns bool
+- `:get_string(string key_value)` -> returns char* | use tostring() to get string
 
 ## con_var : class
 Functions
-- `:get_string()` -> returns bool
-- `:get_int()` -> returns bool
-- `:get_float()` -> returns bool
-- `:set_string(string value)` -> returns bool
-- `:set_int(int value)` -> returns bool
-- `:set_float(float value)` -> returns bool
+- `:get_string()` -> returns char* | use tostring() to get string
+- `:get_int()` -> returns int
+- `:get_float()` -> returns float
+- `:set_string(string value)`
+- `:set_int(int value)`
+- `:set_float(float value)`
 
 ## client_class : structure
 Values
-- `.class_id`
-- `.name`
+- `.class_id` -> returns int
+- `.name` -> returns char* | use tostring() to get string
 
 ## vector3 : class
 Initialization
