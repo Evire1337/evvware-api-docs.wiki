@@ -164,7 +164,10 @@ Functions
 - `:set_netvar_bool(string table, string prop, bool value)`
 - `:set_netvar_vector(string table, string prop, vector3 value)`
 
-## rect : enum
+## rect : structure
+Initialization
+- `.new(int left, int top, int right, int bottom)`
+
 Values
 - `.left`
 - `.top`
