@@ -28,31 +28,31 @@ Values
 
 ## player_info : structure
 Values
-- `.name`
-- `.userid`
-- `.guid`
-- `.friend_id`
-- `.friends_id`
-- `.friends_name`
-- `.fake_player`
-- `.is_hltv`
+- `.name` -> returns char | use tostring() to get string
+- `.userid` -> returns int
+- `.guid` -> returns char | use tostring() to get string
+- `.friend_id` -> returns int
+- `.friends_id` -> returns int
+- `.friends_name` -> returns char | use tostring() to get string
+- `.fake_player` -> returns bool
+- `.is_hltv` -> returns bool
 
 ## game_event : class
 Functions
-- `:get_name()`
-- `:get_int(string key_value)`
-- `:get_float(string key_value)`
-- `:get_bool(string key_value)`
-- `:get_string(string key_value)`
+- `:get_name()` -> returns bool
+- `:get_int(string key_value)` -> returns bool
+- `:get_float(string key_value)` -> returns bool
+- `:get_bool(string key_value)` -> returns bool
+- `:get_string(string key_value)` -> returns bool
 
 ## con_var : class
 Functions
-- `:get_string()`
-- `:get_int()`
-- `:get_float()`
-- `:set_string(string value)`
-- `:set_int(int value)`
-- `:set_float(float value)`
+- `:get_string()` -> returns bool
+- `:get_int()` -> returns bool
+- `:get_float()` -> returns bool
+- `:set_string(string value)` -> returns bool
+- `:set_int(int value)` -> returns bool
+- `:set_float(float value)` -> returns bool
 
 ## client_class : structure
 Values
