@@ -1,13 +1,13 @@
-`get_realtime()`
+`get_realtime()` -> returns float
 
-`get_curtime()`
+`get_curtime()` -> returns float
 
-`get_frametime()`
+`get_frametime()` -> returns float
 
-`get_interval_per_tick()`
+`get_interval_per_tick()` -> returns float
 
-`get_tickcount()`
+`get_tickcount()` -> returns int
 
-`get_max_clients()`
+`get_max_clients()` -> returns int
 
-`get_max_entities()`
+`get_max_entities()` -> returns int
