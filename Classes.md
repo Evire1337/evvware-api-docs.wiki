@@ -72,13 +72,28 @@ Functions
 - `.length()`
 - `.length_2d()`
 - `.length_sqr()`
-- `.normalize(string value)`
+- `.normalize()`
 - `.distance(vector3 value)`
 - `.distance_sqr(vector3 value)`
 - `.dot(vector3 value)`
 - `.is_zero(float value)`
 
 ## vector2 : class
+Initialization
+- `.new(float x, float y)`
+
+Values
+- `.x`
+- `.y`
+
+Functions
+- `.length()`
+- `.length_sqr()`
+- `.distance(vector3 value)`
+- `.distance_sqr(vector3 value)`
+- `.dot(vector3 value)`
+- `.is_zero(float value)`
+
 ## base_entity : class
 ## cs_player : class
 ## weapon_base_gun : class
