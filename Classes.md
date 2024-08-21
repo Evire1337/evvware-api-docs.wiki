@@ -27,7 +27,25 @@ Values
 
 
 ## player_info : structure
+Values
+- `.name`
+- `.userid`
+- `.guid`
+- `.friend_id`
+- `.friends_id`
+- `.friends_name`
+- `.fake_player`
+- `.is_hltv`
+
 ## game_event : class
+Functions
+- `.get_string()`
+- `.get_int()`
+- `.get_float()`
+- `.set_string(string value)`
+- `.set_int(int value)`
+- `.set_float(float value)`
+
 ## con_var : class
 ## client_class : structure
 ## vector3 : class
