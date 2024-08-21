@@ -8,14 +8,14 @@ Values
 - `.b`
 - `.a`
 
-## usercmd
-## player_info
-## game_event
-## con_var
-## client_class
-## vector3
-## vector2
-## base_entity
-## cs_player
-## weapon_base_gun
-## client_frame_stage
+## usercmd : class
+## player_info : structure
+## game_event : class
+## con_var : class
+## client_class : structure
+## vector3 : class
+## vector2 : class
+## base_entity : class
+## cs_player : class
+## weapon_base_gun : class
+## client_frame_stage : enum
