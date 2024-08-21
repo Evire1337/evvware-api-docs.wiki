@@ -1,3 +1,5 @@
+# Usage: [config interface](https://github.com/Evire1337/evvware-api-docs/wiki/config)
+
 ## Aimbot
 - `"aimbot.active"` -> bool
 - `"aimbot.autofire"` -> bool
