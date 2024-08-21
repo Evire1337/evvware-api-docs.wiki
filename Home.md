@@ -1,7 +1,7 @@
 # Interfaces
 
 - ## [client](https://github.com/Evire1337/evvware-api-docs/wiki/client)
-- ## [entities]()
+- ## [entities](https://github.com/Evire1337/evvware-api-docs/wiki/entities)
 - ## [globalvars]()
 - ## [engine]()
 - ## [menu]()
