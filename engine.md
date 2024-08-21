@@ -1,6 +1,6 @@
 `get_screen_size()` -> returns vector2
 
-`client_cmd(string command)`
+`client_cmd(string command)` -> execute client cmd
 
 `get_view_angles()` -> returns vector3
 
