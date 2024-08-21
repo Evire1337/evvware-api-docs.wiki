@@ -113,5 +113,33 @@ Functions
 - `:set_netvar_vector(string table, string prop, vector3 value)`
 
 ## cs_player : class
+- `:origin()`
+- `:velocity()`
+- `:eye_position()`
+- `:eye_angles()`
+- `:get_index()`
+- `:get_client_class()`
+- `:get_active_weapon()`
+- `:next_attack()`
+- `:is_player()`
+- `:is_alive()`
+- `:get_health()`
+- `:get_armor()`
+- `:team()`
+- `:mins()`
+- `:maxs()`
+- `:flags()`
+- `:has_c4()`
+- `:life_state()`
+- `:get_punch_angle()`
+- `:get_netvar_int(string table, string prop)`
+- `:get_netvar_float(string table, string prop)`
+- `:get_netvar_bool(string table, string prop)`
+- `:get_netvar_vector(string table, string prop)`
+- `:set_netvar_int(string table, string prop, int value)`
+- `:set_netvar_float(string table, string prop, float value)`
+- `:set_netvar_bool(string table, string prop, bool value)`
+- `:set_netvar_vector(string table, string prop, vector3 value)`
+
 ## weapon_base_gun : class
 ## client_frame_stage : enum
