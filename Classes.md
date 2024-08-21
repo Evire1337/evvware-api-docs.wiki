@@ -3,27 +3,27 @@ Initialization
 - `.new(int r, int g, int b, int a)`
 
 Values
-- `.r`
-- `.g`
-- `.b`
-- `.a`
+- `.r` -> returns int
+- `.g` -> returns int
+- `.b` -> returns int
+- `.a` -> returns int
 
 ## usercmd : class
 Values
-- `.command_number`
-- `.tickcount`
-- `.viewangles`
-- `.forwardmove`
-- `.sidemove`
-- `.upmove`
-- `.buttons`
-- `.impulse`
-- `.weaponselect`
-- `.weaponsubtype`
-- `.random_seed`
-- `.mousedx`
-- `.mousedy`
-- `.hasbeenpredicted`
+- `.command_number` -> returns int
+- `.tickcount` -> returns int
+- `.viewangles` -> returns vector3
+- `.forwardmove` -> returns float
+- `.sidemove` -> returns float
+- `.upmove` -> returns float
+- `.buttons` -> returns int
+- `.impulse` -> returns int
+- `.weaponselect` -> returns int
+- `.weaponsubtype` -> returns int
+- `.random_seed` -> returns int
+- `.mousedx` -> returns int
+- `.mousedy` -> returns int
+- `.hasbeenpredicted` -> returns bool
 
 
 ## player_info : structure
