@@ -4,7 +4,7 @@
 - ## [entities](https://github.com/Evire1337/evvware-api-docs/wiki/entities)
 - ## [globalvars](https://github.com/Evire1337/evvware-api-docs/wiki/globalvars)
 - ## [engine](https://github.com/Evire1337/evvware-api-docs/wiki/engine)
-- ## [menu]()
+- ## [menu](https://github.com/Evire1337/evvware-api-docs/wiki/menu)
 - ## [config]()
 - ## [cvar]()
 - ## [render]()
