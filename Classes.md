@@ -114,29 +114,29 @@ Functions
 
 ## cs_player : class
 Functions
-- `:origin()`
-- `:velocity()`
-- `:eye_position()`
-- `:eye_angles()`
-- `:get_index()`
-- `:get_client_class()`
-- `:get_active_weapon()`
-- `:next_attack()`
-- `:is_player()`
-- `:is_alive()`
-- `:get_health()`
-- `:get_armor()`
-- `:team()`
-- `:mins()`
-- `:maxs()`
-- `:flags()`
-- `:has_c4()`
-- `:life_state()`
-- `:get_punch_angle()`
-- `:get_netvar_int(string table, string prop)`
-- `:get_netvar_float(string table, string prop)`
-- `:get_netvar_bool(string table, string prop)`
-- `:get_netvar_vector(string table, string prop)`
+- `:origin()` -> returns vector3
+- `:velocity()` -> returns vector3
+- `:eye_position()` -> returns vector3
+- `:eye_angles()` -> returns vector3
+- `:get_index()` -> returns int
+- `:get_client_class()` -> returns client_class
+- `:get_active_weapon()` -> returns weapon_base_gun
+- `:next_attack()` -> returns float
+- `:is_player()` -> returns bool
+- `:is_alive()` -> returns bool
+- `:get_health()` -> returns int
+- `:get_armor()` -> returns int
+- `:team()` -> returns int
+- `:mins()` -> returns vector3
+- `:maxs()` -> returns vector3
+- `:flags()` -> returns int
+- `:has_c4()` -> returns bool
+- `:life_state()` -> returns int
+- `:get_punch_angle()` -> returns vector3
+- `:get_netvar_int(string table, string prop)` -> returns int
+- `:get_netvar_float(string table, string prop)` -> returns float
+- `:get_netvar_bool(string table, string prop)` -> returns bool
+- `:get_netvar_vector(string table, string prop)` -> returns vector3
 - `:set_netvar_int(string table, string prop, int value)`
 - `:set_netvar_float(string table, string prop, float value)`
 - `:set_netvar_bool(string table, string prop, bool value)`
