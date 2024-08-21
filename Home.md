@@ -1,1 +1,29 @@
-Welcome to the evvware-api-docs wiki!
+# Interfaces
+
+- ## [client]()
+- ## [entities]()
+- ## [globalvars]()
+- ## [engine]()
+- ## [menu]()
+- ## [config]()
+- ## [cvar]()
+- ## [render]()
+
+# Classes
+
+- ## [color]()
+- ## [usercmd]()
+- ## [player_info]()
+- ## [game_event]()
+- ## [con_var]()
+- ## [client_class]()
+- ## [vector3]()
+- ## [vector2]()
+- ## [base_entity]()
+- ## [cs_player]()
+- ## [weapon_base_gun]()
+- ## [client_frame_stage]()
+
+
+# Callback Types []()
+# Config Data Manipulations []()
