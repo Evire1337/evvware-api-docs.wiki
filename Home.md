@@ -9,21 +9,6 @@
 - ## [cvar](https://github.com/Evire1337/evvware-api-docs/wiki/cvar)
 - ## [render](https://github.com/Evire1337/evvware-api-docs/wiki/render)
 
-# [Classes]()
-
-- ## [color]()
-- ## [usercmd]()
-- ## [player_info]()
-- ## [game_event]()
-- ## [con_var]()
-- ## [client_class]()
-- ## [vector3]()
-- ## [vector2]()
-- ## [base_entity]()
-- ## [cs_player]()
-- ## [weapon_base_gun]()
-- ## [client_frame_stage]()
-
-
+# [Classes](https://github.com/Evire1337/evvware-api-docs/wiki/Classes)
 # Callback Types []()
 # Config Data Manipulations []()
