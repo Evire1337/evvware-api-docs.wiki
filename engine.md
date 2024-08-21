@@ -16,6 +16,6 @@
 
 `get_latency()` -> returns float
 
-`get_player_info(int index)` -> returns player_info structuree
+`get_player_info(int index)` -> returns player_info structure
 
 `get_player_by_userid(int userid)` -> returns int
