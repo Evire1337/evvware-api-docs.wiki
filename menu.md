@@ -10,8 +10,8 @@
 
 `add_text(string text)`
 
-`jump()`
+`jump()` -> adds jump
 
-`space()`
+`space()` -> adds space
 
-`same_line()`
+`same_line()` -> same line for the next element
