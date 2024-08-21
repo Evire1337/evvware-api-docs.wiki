@@ -1,1 +1,1 @@
-`find_var(string name)`
+`find_var(string name)` -> returns con_var class
