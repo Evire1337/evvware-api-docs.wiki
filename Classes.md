@@ -96,24 +96,21 @@ Functions
 
 ## base_entity : class
 Functions
-- `.origin()`
-- `.length_sqr()`
-- `.distance()`
-- `.distance_sqr()`
-- `.dot()`
-- `.is_zero()`
-- `.length()`
-- `.length_sqr()`
-- `.distance()`
-- `.distance_sqr()`
-- `.dot()`
-- `.is_zero()`
-- `.length()`
-- `.length_sqr()`
-- `.distance()`
-- `.distance_sqr()`
-- `.dot()`
-- `.is_zero()`
+- `:origin()`
+- `:get_index()`
+- `:get_client_class()`
+- `:is_player()`
+- `:team()`
+- `:mins()`
+- `:maxs()`
+- `:get_netvar_int(string table, string prop)`
+- `:get_netvar_float(string table, string prop)`
+- `:get_netvar_bool(string table, string prop)`
+- `:get_netvar_vector(string table, string prop)`
+- `:set_netvar_int(string table, string prop, int value)`
+- `:set_netvar_float(string table, string prop, float value)`
+- `:set_netvar_bool(string table, string prop, bool value)`
+- `:set_netvar_vector(string table, string prop, vector3 value)`
 
 ## cs_player : class
 ## weapon_base_gun : class
