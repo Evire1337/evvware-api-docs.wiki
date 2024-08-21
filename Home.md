@@ -6,7 +6,7 @@
 - ## [engine](https://github.com/Evire1337/evvware-api-docs/wiki/engine)
 - ## [menu](https://github.com/Evire1337/evvware-api-docs/wiki/menu)
 - ## [config](https://github.com/Evire1337/evvware-api-docs/wiki/config)
-- ## [cvar]()
+- ## [cvar](https://github.com/Evire1337/evvware-api-docs/wiki/cvar)
 - ## [render]()
 
 # Classes
