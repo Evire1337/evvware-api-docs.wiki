@@ -1,4 +1,4 @@
-# Showcase: [click](https://github.com/Evire1337/evvware-api-docs/blob/main/showcase.lua)
+# Lua Example: [click](https://github.com/Evire1337/evvware-api-docs/blob/main/showcase.lua)
 
 # Interfaces
 
