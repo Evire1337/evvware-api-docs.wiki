@@ -14,7 +14,7 @@
 
 ## Function arguments
 
-- `pre_create_move` & `create_move` -> cmd ( example: local function on_function(cmd) )
+- `pre_create_move` & `create_move` -> usercmd ( example: local function on_function(cmd) )
 
 - `pre_frame_stage_notify` & `frame_stage_notify` -> client_frame_stage ( example: local function on_function(stage) )
 
