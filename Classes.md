@@ -96,17 +96,17 @@ Functions
 
 ## base_entity : class
 Functions
-- `:origin()`
-- `:get_index()`
-- `:get_client_class()`
-- `:is_player()`
-- `:team()`
-- `:mins()`
-- `:maxs()`
-- `:get_netvar_int(string table, string prop)`
-- `:get_netvar_float(string table, string prop)`
-- `:get_netvar_bool(string table, string prop)`
-- `:get_netvar_vector(string table, string prop)`
+- `:origin()` -> returns vector3
+- `:get_index()` -> returns int
+- `:get_client_class()` -> returns client_class
+- `:is_player()` -> returns bool
+- `:team()` -> returns int
+- `:mins()` -> returns vector3
+- `:maxs()` -> returns vector3
+- `:get_netvar_int(string table, string prop)` -> returns int
+- `:get_netvar_float(string table, string prop)` -> returns float
+- `:get_netvar_bool(string table, string prop)` -> returns bool
+- `:get_netvar_vector(string table, string prop)` -> returns vector3
 - `:set_netvar_int(string table, string prop, int value)`
 - `:set_netvar_float(string table, string prop, float value)`
 - `:set_netvar_bool(string table, string prop, bool value)`
