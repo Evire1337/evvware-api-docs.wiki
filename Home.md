@@ -13,4 +13,4 @@
 
 # [Classes](https://github.com/Evire1337/evvware-api-docs/wiki/Classes)
 # [Callback Types](https://github.com/Evire1337/evvware-api-docs/wiki/callback-types)
-# Config Data Manipulations []()
+# [Config Data Manipulations](https://github.com/Evire1337/evvware-api-docs/wiki/config-data-manipulations)
