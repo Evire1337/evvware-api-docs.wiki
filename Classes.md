@@ -166,10 +166,10 @@ Functions
 
 ## rect : structure
 Values
-- `.left`
-- `.top`
-- `.right`
-- `.bottom`
+- `.left` -> returns int
+- `.top` -> returns int
+- `.right` -> returns int
+- `.bottom` -> returns int
 
 ## client_frame_stage : enum
 Values
