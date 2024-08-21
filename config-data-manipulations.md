@@ -123,27 +123,6 @@ setup_item(&config_vars->colors.draw_throwed_grenades, Color::White, XorStr("col
 setup_item(&config_vars->colors.grenade_trajectory, Color::White, XorStr("colors.grenade_trajectory"));
 setup_item(&config_vars->colors.draw_hitmarkers, Color::White, XorStr("colors.draw_hitmarkers"));
 
-for (auto i = 0; i < visuals_esp_targets_count; ++i) {
-	setup_item(&config_vars->colors.esp_name[i], Color::White, std::to_string(i) + XorStr("colors.esp_name"));
-	setup_item(&config_vars->colors.esp_box[i], Color::White, std::to_string(i) + XorStr("colors.esp_box"));
-	setup_item(&config_vars->colors.esp_weapon_ammo[i], Color(85, 185, 255), std::to_string(i) + XorStr("colors.esp_weapon_ammo"));
-	setup_item(&config_vars->colors.esp_weapon_name[i], Color::White, std::to_string(i) + XorStr("colors.esp_weapon_name"));
-	setup_item(&config_vars->colors.esp_skeleton[i], Color::White, std::to_string(i) + XorStr("colors.esp_skeleton"));
-	setup_item(&config_vars->colors.esp_money[i], Color(150, 255, 148), std::to_string(i) + XorStr("colors.esp_money"));
-	setup_item(&config_vars->colors.esp_defusing[i], Color(111, 153, 219), std::to_string(i) + XorStr("colors.esp_defusing"));
-	setup_item(&config_vars->colors.esp_bomb[i], Color(233, 135, 131), std::to_string(i) + XorStr("colors.esp_bomb"));
-	setup_item(&config_vars->colors.healthbar_gradient_start[i], Color(0, 255, 0), std::to_string(i) + XorStr("colors.healthbar_gradient_start"));
-	setup_item(&config_vars->colors.healthbar_gradient_end[i], Color(255, 0, 0), std::to_string(i) + XorStr("colors.healthbar_gradient_end"));
-	setup_item(&config_vars->colors.healthbar_color[i], Color(0, 255, 0), std::to_string(i) + XorStr("colors.healthbar_color"));
-}
-
-for (auto i = 0; i < render_targets_count; ++i) {
-	for (auto k = 0; k < render_targets_count; ++k) {
-		setup_item(&config_vars->colors.chams[i][k], Color::White, std::to_string(i) + std::to_string(k) + XorStr("colors.chams"));
-	}
-}
-
-
 
 ## Binds
 setup_item(&config_vars->binds.thirdperson, c_key_bind(toggle), XorStr("binds.thirdperson"));
