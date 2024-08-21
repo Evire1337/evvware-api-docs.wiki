@@ -1,21 +1,21 @@
-`get_screen_size()`
+`get_screen_size()` -> returns vector2
 
 `client_cmd(string command)`
 
-`get_view_angles()`
+`get_view_angles()` -> returns vector3
 
 `set_view_angles(vector3 angles)`
 
-`is_in_game()`
+`is_in_game()` -> returns bool
 
-`is_connected()`
+`is_connected()` -> returns bool
 
-`is_successfully_connected()`
+`is_successfully_connected()` -> returns bool | is_successfully_connected -> is_in_game && is_connected
 
-`get_max_clients()`
+`get_max_clients()` -> returns int
 
-`get_latency()`
+`get_latency()` -> returns float
 
-`get_player_info(int index)`
+`get_player_info(int index)` -> returns player_info structuree
 
-`get_player_by_userid(int userid)`
+`get_player_by_userid(int userid)` -> returns int
