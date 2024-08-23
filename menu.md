@@ -6,6 +6,8 @@
 
 `add_dropdown(string text, int variable, string items)` -> returns int
 
+`add_color_picker(string text, color variable, bool alpha_edit)` -> returns color class
+
 `add_button(string text, vector2 size)` -> returns bool
 
 `add_text(string text)`
