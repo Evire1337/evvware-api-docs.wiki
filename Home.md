@@ -1,6 +1,6 @@
 # Lua Example: [click](https://github.com/Evire1337/evvware-api-docs/blob/main/showcase.lua)
 
-# Update Logs: [click](https://github.com/Evire1337/evvware-api-docs/wiki/change-log)
+# Change Log: [click](https://github.com/Evire1337/evvware-api-docs/wiki/change-log)
 
 ###
 
