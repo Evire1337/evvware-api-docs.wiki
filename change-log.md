@@ -12,7 +12,7 @@
 #
 #
 
-# Change Log 08.23.2024
+# [Change Log 08.23.2024]()
 
 # Classes
 ## base_entity : class
