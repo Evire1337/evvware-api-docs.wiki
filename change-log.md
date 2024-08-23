@@ -1,3 +1,17 @@
+# Change Log 08.24.2024
+
+# Interfaces
+
+## Menu
+- `add_multi_dropdown(string text, table variable, bool clear_last_element, bool only_one_element)` -> returns lua table
+
+## Engine
+- `get_local_player_index()` -> returns local player index
+- `get_latency()` -> now works, returns float
+
+#
+#
+
 # Change Log 08.23.2024
 
 # Classes
