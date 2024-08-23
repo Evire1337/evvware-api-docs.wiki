@@ -12,6 +12,8 @@
 
 - `paint_traverse` -> after original call & after esp
 
+- `on_antiaim` -> after all checks
+
 ## Function arguments
 
 - `pre_create_move` & `create_move` -> [usercmd](https://github.com/Evire1337/evvware-api-docs/wiki/Classes#usercmd--class) ( example: local function on_function(cmd) )
@@ -23,4 +25,6 @@
 - `menu_render` -> nothing ( example: local function on_function() )
 
 - `paint_traverse` -> nothing ( example: local function on_function() )
+
+- `on_antiaim` -> [usercmd](https://github.com/Evire1337/evvware-api-docs/wiki/Classes#usercmd--class) ( example: local function on_function(cmd) )
 
