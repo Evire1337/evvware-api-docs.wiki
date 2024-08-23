@@ -6,7 +6,7 @@
 - `add_multi_dropdown(string text, luatable variable, bool clear_last_element, bool only_one_element)` -> returns luatable
 
 ## Engine
-- `get_local_player_index()` -> returns local player index
+- `get_local_player_index()` -> returns int | local player index
 - `get_latency()` -> now works, returns float
 
 #
