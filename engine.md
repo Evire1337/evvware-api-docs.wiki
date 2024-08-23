@@ -19,3 +19,5 @@
 `get_player_info(int index)` -> returns player_info structure
 
 `get_player_by_userid(int userid)` -> returns int
+
+- `get_local_player_index()` -> returns int | local player index
