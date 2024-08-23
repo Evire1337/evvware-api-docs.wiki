@@ -3,7 +3,7 @@
 # Interfaces
 
 ## Menu
-- `add_multi_dropdown(string text, table variable, bool clear_last_element, bool only_one_element)` -> returns lua table
+- `add_multi_dropdown(string text, luatable variable, bool clear_last_element, bool only_one_element)` -> returns luatable
 
 ## Engine
 - `get_local_player_index()` -> returns local player index
