@@ -28,3 +28,8 @@ Functions:
 
 ## Menu
 - `add_color_picker(string text, color variable, bool alpha_edit)` -> returns color class
+
+#
+
+# Callback Types
+## [on_antiaim](https://github.com/Evire1337/evvware-api-docs/wiki/callback-types)
