@@ -111,6 +111,7 @@ Functions
 - `:set_netvar_float(string table, string prop, float value)`
 - `:set_netvar_bool(string table, string prop, bool value)`
 - `:set_netvar_vector(string table, string prop, vector3 value)`
+- `get_prop(string table, string prop)` -> returns netvar_array class
 
 ## cs_player : class
 Functions
@@ -133,6 +134,8 @@ Functions
 - `:has_c4()` -> returns bool
 - `:life_state()` -> returns int
 - `:get_punch_angle()` -> returns vector3
+- `shots_fired()` -> returns int
+- `is_scoped()` -> returns bool
 - `:get_netvar_int(string table, string prop)` -> returns int
 - `:get_netvar_float(string table, string prop)` -> returns float
 - `:get_netvar_bool(string table, string prop)` -> returns bool
@@ -141,6 +144,7 @@ Functions
 - `:set_netvar_float(string table, string prop, float value)`
 - `:set_netvar_bool(string table, string prop, bool value)`
 - `:set_netvar_vector(string table, string prop, vector3 value)`
+- `get_prop(string table, string prop)` -> returns netvar_array class
 
 ## weapon_base_gun : class
 Functions
@@ -163,6 +167,7 @@ Functions
 - `:set_netvar_float(string table, string prop, float value)`
 - `:set_netvar_bool(string table, string prop, bool value)`
 - `:set_netvar_vector(string table, string prop, vector3 value)`
+- `get_prop(string table, string prop)` -> returns netvar_array class
 
 ## rect : structure
 Values
@@ -181,3 +186,10 @@ Values
 - `.FRAME_NET_UPDATE_END`
 - `.FRAME_RENDER_START`
 - `.FRAME_RENDER_END`
+
+## netvar_array : class
+Functions:
+- `get_int_index(int index)` -> returns int
+- `get_float_index(int index)` -> returns float
+- `set_int_index(int index, int value)`
+- `set_float_index(int index, float value)`
