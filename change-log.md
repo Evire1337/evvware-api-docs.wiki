@@ -1,7 +1,7 @@
 # [Change Log 08.24.2024]()
 
 # Config Data Manipulations
-- `removals.scope_render` -> returns int
+- `removals.scope_render` -> int
 
 #
 #
