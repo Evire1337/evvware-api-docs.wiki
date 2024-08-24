@@ -1,5 +1,13 @@
 # [Change Log 08.24.2024]()
 
+# Config Data Manipulations
+- `removals.scope_render` -> returns int
+
+#
+#
+
+# [Change Log 08.24.2024]()
+
 # Interfaces
 
 ## Menu
