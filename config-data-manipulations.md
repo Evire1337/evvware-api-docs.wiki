@@ -109,6 +109,8 @@
 - `"removals.no_smoke"` -> bool
 - `"removals.no_scope"` -> bool
 
+- `removals.scope_render` -> int
+
 
 
 
