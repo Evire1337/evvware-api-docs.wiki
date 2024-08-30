@@ -18,6 +18,12 @@ Functions
 - `:set_height(int new_size) -> returns bool | Possible to change [font_structure]() height
 
 #
+
+# Callback Types
+- [create_move](https://github.com/Evire1337/evvware-api-docs/wiki/callback-types) -> fixed issues with receiving fakelag
+
+
+#
 #
 
 # [Change Log 08.24.2024]()
