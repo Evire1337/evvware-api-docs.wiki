@@ -13,9 +13,9 @@ Values
 - `.font` -> returns font_class class
 
 Functions
-- `:set_size(int new_size) -> returns bool | Possible to change [font_structure]() size
-- `:set_weight(int new_size) -> returns bool | Possible to change [font_structure]() weight
-- `:set_height(int new_size) -> returns bool | Possible to change [font_structure]() height
+- `:set_size(int new_size)` -> returns bool | Possible to change [font_structure]() size
+- `:set_weight(int new_size)` -> returns bool | Possible to change [font_structure]() weight
+- `:set_height(int new_size)` -> returns bool | Possible to change [font_structure]() height
 
 #
 
