@@ -193,3 +193,7 @@ Functions:
 - `get_float_index(int index)` -> returns float
 - `set_int_index(int index, int value)`
 - `set_float_index(int index, float value)`
+
+## vertex : structure
+Initialization
+- `.new(vector2 start, vector2 end)`
