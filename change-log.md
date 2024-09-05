@@ -5,6 +5,8 @@
 ## Render
 - `.polygon(int count, vertex_table vertexs, color col)` -> new
 - `.triangle(vector2 first, vector2 second, vector2 third, color col)` -> new
+- `.gradient_rect_vertical(vector2 pos, vector2 size, color first, color second)` -> new
+- `.gradient_rect_horizontal(vector2 pos, vector2 size, color first, color second)` -> new
 
 #
 
