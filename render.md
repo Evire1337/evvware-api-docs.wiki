@@ -17,3 +17,12 @@
 `get_text_size(font_class font, string text)` -> returns vector2
 
 `world2screen(vector3 in, vector3 out)` -> returns vector2
+
+`polygon(int count, vertex_table vertexs, color col)`
+
+`triangle(vector2 first, vector2 second, vector2 third, color col)`
+
+`gradient_rect_vertical(vector2 pos, vector2 size, color first, color second)`
+
+`gradient_rect_horizontal(vector2 pos, vector2 size, color first, color second)`
+
