@@ -1,4 +1,39 @@
-# [Temporary 08.30.2024]()
+# [Temporary 09.05.2024]()
+
+# Interfaces
+
+## Render
+- `.polygon(int count, vertex_table vertexs, color col)` -> new
+- `.triangle(vector2 first, vector2 second, vector2 third, color col)` -> new
+
+#
+
+# Classes
+## vertex : structure
+Initialization
+- `.new(vector2d start, vector2d end)`
+
+#
+
+# ⚠️ Some Info ⚠️
+- `vertex_table` means in lua table for example:
+
+- `1st example:`
+
+`local vertex1 = vertex.new(vector2.new(0, 0), vector2.new(0, 0))`
+
+`local vertex2 = vertex.new(vector2.new(100, 100), vector2.new(100, 100))`
+
+`local t = { vertex1, vertex2 }` -> its [lua table](), but with vertexes, so its [vertex_table]()
+
+- `2nd example:`
+
+`local t = { vertex.new(vector2.new(0, 0), vector2.new(0, 0)), vertex.new(vector2.new(100, 100), vector2.new(100, 100)) }` -> its [lua table](), but with vertexes, so its [vertex_table]()
+
+#
+#
+
+# [Change Log 08.30.2024]()
 
 # Interfaces
 
