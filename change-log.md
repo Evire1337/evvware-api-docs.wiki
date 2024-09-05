@@ -11,7 +11,7 @@
 # Classes
 ## vertex : structure
 Initialization
-- `.new(vector2d start, vector2d end)`
+- `.new(vector2 start, vector2 end)`
 
 #
 
