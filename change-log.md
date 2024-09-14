@@ -2,6 +2,16 @@
 
 # Interfaces
 
+## Client
+- `.get_current_version()` -> new | returns string
+
+#
+#
+
+# [Change Log 09.05.2024]()
+
+# Interfaces
+
 ## Render
 - `.polygon(int count, vertex_table vertexs, color col)` -> new
 - `.triangle(vector2 first, vector2 second, vector2 third, color col)` -> new
