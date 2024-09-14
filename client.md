@@ -9,3 +9,5 @@
 `get_send_packet()` -> returns bool
 
 `set_send_packet(bool packet)` -> possible to change bSendPacket
+
+`get_current_version()` -> returns string
