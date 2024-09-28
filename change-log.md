@@ -6,7 +6,7 @@
 - `.is_thirdperson()` -> new | returns bool
 
 ## Render
-- `.world2screen(vector3 in, vector2 out)` -> 2nd parameter now is `vector2`, not `vector3` and returns `bool`
+- `.world2screen(vector3 in, vector2 out)` -> removed 2nd parameter, if `world2screen` is false then your returned value will be with vectors -1, -1
 
 #
 #
