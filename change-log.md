@@ -9,7 +9,7 @@
 - `.world2screen(vector3 in, vector2 out)` -> removed 2nd parameter, if `world2screen` is false then your returned value will be with vectors -1, -1
 
 ## Menu
-- `add_keybind(string text, int key_index, key_bind_mode key_mode)` -> returns c_key_bind class
+- `add_keybind(string text, c_key_bind keybind)` -> returns c_key_bind class
 
 #
 
