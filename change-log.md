@@ -8,6 +8,21 @@
 ## Render
 - `.world2screen(vector3 in, vector2 out)` -> removed 2nd parameter, if `world2screen` is false then your returned value will be with vectors -1, -1
 
+## Menu
+- `add_keybind(string text, int key_index, int key_mode)` -> returns c_key_bind
+
+#
+
+# Classes
+## c_key_bind : class
+Initialization
+- `.new(int key_index, int key_mode)`
+
+Values
+- `.key` -> returns key index
+- `.mode` -> returns key mode
+- `.toggle` -> returns key toggle
+
 #
 #
 
