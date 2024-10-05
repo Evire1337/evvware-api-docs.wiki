@@ -76,7 +76,7 @@ Functions
 - `:distance(vector3 value)` -> returns float
 - `:distance_sqr(vector3 value)` -> returns float
 - `:dot(vector3 value)` -> returns float
-- `:is_zero(float value)` -> returns bool
+- `:is_zero()` -> returns bool
 
 ## vector2 : class
 Initialization
@@ -92,7 +92,7 @@ Functions
 - `:distance(vector3 value)` -> returns float
 - `:distance_sqr(vector3 value)` -> returns float
 - `:dot(vector3 value)` -> returns float
-- `:is_zero(float value)` -> returns bool
+- `:is_zero()` -> returns bool
 
 ## base_entity : class
 Functions
