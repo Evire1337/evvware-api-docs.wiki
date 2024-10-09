@@ -1,4 +1,13 @@
-# [Change Log 09.14.2024]()
+# [Change Log 09.10.2024]()
+
+# Interfaces
+
+## Menu
+- `add_keybind(string text, c_key_bind keybind, string keybind_name)` -> added 3rd parameter
+
+#
+
+# [Change Log 09.04.2024]()
 
 # Interfaces
 
