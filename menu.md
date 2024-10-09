@@ -12,6 +12,8 @@
 
 `add_button(string text, vector2 size)` -> returns bool
 
+`add_keybind(string text, c_key_bind keybind, string keybind_name)` -> returns c_key_bind class
+
 `add_text(string text)`
 
 `jump()` -> adds jump
