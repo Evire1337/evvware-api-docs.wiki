@@ -20,4 +20,6 @@
 
 `get_player_by_userid(int userid)` -> returns int
 
-- `get_local_player_index()` -> returns int | local player index
+`get_local_player_index()` -> returns int | local player index
+
+`is_thirdperson()` -> returns bool
