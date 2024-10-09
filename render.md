@@ -16,7 +16,7 @@
 
 `get_text_size(font_class font, string text)` -> returns vector2
 
-`world2screen(vector3 in, vector3 out)` -> returns vector2
+`world2screen(vector3 in)` -> returns vector2, if `world2screen` is false then your returned value will be with vectors -1, -1
 
 `polygon(int count, vertex_table vertexs, color col)`
 
