@@ -1,3 +1,11 @@
+# [Change Log 10.10.2024]()
+
+# New Information
+
+## [Keybind Key Symbols](https://github.com/Evire1337/evvware-api-docs/wiki/Keybind-Key-Symbols)
+
+#
+
 # [Change Log 09.10.2024]()
 
 # Interfaces
