@@ -1,3 +1,20 @@
+# [Temporary 12.10.2024]()
+
+# Classes
+## menu_settings : class
+Initialization
+- `.new()`
+
+Functions
+- `:add_checkbox_settings()` -> creates preparation
+- `:add_data(string name, DATA varaible)` -> returns DATA
+- `:create()` -> create an checkbox with the settings
+
+# ⚠️ Some Info ⚠️
+#### `DATA` means it only supports a specific `data variables`. In this case it means: `checkbox`, `slider_int`, `slider_float`, `color_picker`
+
+#
+
 # [Change Log 10.10.2024]()
 
 # New Information
