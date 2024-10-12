@@ -6,7 +6,7 @@ Initialization
 - `.new()`
 
 Functions
-- `:add_checkbox_settings()` -> creates preparation
+- `:add_checkbox_settings(string name, bool variable)` -> creates preparation
 - `:add_data(string name, DATA varaible)` -> returns DATA
 - `:create()` -> create an checkbox with the settings
 
