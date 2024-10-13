@@ -1,12 +1,15 @@
-# [Temporary 12.10.2024]()
+# [Temporary 13.10.2024]()
 
 # Interfaces
 
-## Config
+## Client
+- `add_esp_flag(esp_flag esp_flag_data)` -> add in esp flags your own flag
 
+## Config
 - `get_bool`, `get_int`, `get_float`, `get_color` -> removed, replaced with  `get_value`
 
 - `set_bool`, `set_int`, `set_float`, `set_color` -> removed, replaced with `set_value`
+
 
 # Classes
 ## menu_settings : class
@@ -17,6 +20,17 @@ Functions
 - `:add_checkbox_settings(string name, bool variable)` -> creates preparation
 - `:add_data(string name, DATA varaible)` -> returns DATA
 - `:create()` -> create an checkbox with the settings
+
+## esp_flag : structure
+Initialization
+- `.new(bool only_enemies, esp_flag_position position, string text, color col)`
+
+## esp_flag_position : enum int
+Values
+- `top`
+- `left`
+- `right`
+- `bottom`
 
 # ⚠️ Some Info ⚠️
 #### `DATA` means it only supports a specific `data variables`. In this case it means: `checkbox`, `slider_int`, `slider_float`, `color_picker`
