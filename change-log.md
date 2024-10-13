@@ -1,5 +1,13 @@
 # [Temporary 12.10.2024]()
 
+# Interfaces
+
+## Config
+
+- `get_bool`, `get_int`, `get_float`, `get_color` -> removed, replaced with  `get_value`
+
+- `set_bool`, `set_int`, `set_float`, `set_color` -> removed, replaced with `set_value`
+
 # Classes
 ## menu_settings : class
 Initialization
