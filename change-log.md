@@ -1,3 +1,20 @@
+# [Pending Changes]
+
+# Interfaces
+
+# Classes
+## base_entity : class
+Functions
+- `.is_dormant()` -> returns bool
+
+## cs_player : class
+Functions
+- `.is_dormant()` -> returns bool
+
+## weapon_base_gun : class
+Functions
+- `.is_dormant()` -> returns bool
+
 # [Change log 05.11.2024]()
 
 # Interfaces
