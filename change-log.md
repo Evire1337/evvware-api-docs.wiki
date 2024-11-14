@@ -5,6 +5,9 @@
 ## Menu
 - `.is_open()` -> returns bool
 
+## Engine
+- `.get_cursor_pos()` -> returns vector2d
+
 # Classes
 ## base_entity : class
 Functions
