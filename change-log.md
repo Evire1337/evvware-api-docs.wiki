@@ -6,7 +6,7 @@
 - `.is_open()` -> returns bool
 
 ## Engine
-- `.get_cursor_pos()` -> returns vector2d
+- `.get_cursor_pos()` -> returns vector2
 
 # Classes
 ## base_entity : class
