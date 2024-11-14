@@ -7,6 +7,7 @@
 
 ## Engine
 - `.get_cursor_pos()` -> returns vector2
+- `.is_hold_lmb()` -> returns bool | if you hold down the left mouse button
 
 # Classes
 ## base_entity : class
