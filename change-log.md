@@ -2,6 +2,9 @@
 
 # Interfaces
 
+## Menu
+- `is_open()` -> returns bool
+
 # Classes
 ## base_entity : class
 Functions
