@@ -1,3 +1,35 @@
+# [Pending Changes]()
+
+# Interfaces
+
+## Engine
+- `.trace_ray(game_ray ray, int mask, trace_filter_default trace, game_trace trace)`
+
+# Classes
+## game_trace : structure
+Values
+- `.all_solid` -> returns bool
+- `.start_solid` -> returns bool
+
+- `.fraction` -> returns float
+
+- `.hitgroup` -> returns int
+- `.hitbox` -> returns int
+
+- `.start_position` -> returns vector3
+- `.end_position` -> returns vector3
+- `.entity` -> returns base_entity ( if you want to know what player it is, add a check `trace.entity and trace.entity:is_player()` )
+
+## game_ray : structure
+Functions
+- `:init(vector3 start_position, vector3 end_position)`
+
+## trace_filter_default : class
+Initialization
+- `.new(base_entity entity)`
+
+#
+
 # [Change Log 18.11.2024]()
 
 # Interfaces
@@ -21,6 +53,8 @@ Functions
 ## weapon_base_gun : class
 Functions
 - `:is_dormant()` -> returns bool
+
+#
 
 # [Change log 05.11.2024]()
 
