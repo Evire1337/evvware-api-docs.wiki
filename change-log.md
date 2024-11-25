@@ -1,3 +1,16 @@
+# [Pending Changes]()
+
+# Classes
+## game_trace : structure
+Initialization
+- `.new()`
+
+## game_ray : structure
+Initialization
+- `.new()`
+
+#
+
 # [Change Log 21.11.2024]()
 
 # Interfaces
