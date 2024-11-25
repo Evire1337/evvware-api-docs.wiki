@@ -1,4 +1,4 @@
-# [Pending Changes]()
+# [Change Log 25.11.2024]()
 
 # Classes
 ## game_trace : structure
