@@ -11,3 +11,7 @@
 `set_send_packet(bool packet)` -> possible to change bSendPacket
 
 `get_current_version()` -> returns string
+
+`get_hitbox_box(cs_player player, int id)` -> returns vector3, vector3 | returns HitboxBoxMinSize (vector3), HitboxBoxMaxSize (vector3)
+
+`get_hitbox_position(cs_player player, int id)` -> returns vector3
