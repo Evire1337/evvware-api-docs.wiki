@@ -197,3 +197,9 @@ Functions:
 ## vertex : structure
 Initialization
 - `.new(vector2 start, vector2 end)`
+
+## trace_filter_custom : class
+Initialization
+- `.new(function(entity, mask)`
+
+- `end)`
