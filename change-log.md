@@ -1,6 +1,6 @@
 # [Change Log 07.03.2026]()
 
-# Пожалуйста посмотрите последний showcase.lua что бы разобраться как происходит текущий рендер луа элементов в меню
+# [Пожалуйста посмотрите последний showcase.lua что бы разобраться как происходит текущий рендер луа элементов в меню](https://github.com/Evire1337/evvware-api-docs/blob/main/showcase.lua)
 
 # Callbacks
 - `client.register_callback("menu_render")` is deprecated (no longer available)
