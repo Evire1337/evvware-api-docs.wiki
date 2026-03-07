@@ -1,3 +1,66 @@
+# [Change Log 07.03.2026]()
+
+# Пожалуйста посмотрите последний showcase.lua что бы разобраться как происходит текущий рендер луа элементов в меню
+
+# Callbacks
+- `client.register_callback("menu_render")` is deprecated (no longer available)
+
+# Interfaces
+
+## Menu
+- `.jump()` is deprecated (no longer available)
+- `.space()` is deprecated (no longer available)
+- `.same_line()` is deprecated (no longer available)
+- `.add_text(string text)` is deprecated (no longer available)
+- `.add_keybind(string text, c_key_bind keybind, string keybind_name)` is deprecated (no longer available)
+- `.add_button(string text, vector2 size)` is deprecated (no longer available)
+- `.add_color_picker(string text, color variable, bool alpha_edit)` is deprecated (no longer available)
+- `.add_multi_dropdown(string text, luatable variable, bool clear_last_element, bool only_one_element)` is deprecated (no longer available)
+- `.add_dropdown(string text, int variable, string items)` is deprecated (no longer available)
+- `.add_slider_int(string text, int variable, int min, int max)` is deprecated (no longer available)
+- `.add_slider_float(string text, float variable, float min, float max)` is deprecated (no longer available)
+- `.add_checkbox(string text, bool variable)` is deprecated (no longer available)
+
+## Engine
+- `.get_game_directory()` -> returns game directory
+
+
+## `create_ui_manager()` -> returns `ui_manager` class (1 per lua)
+
+# Classes
+## ui_manager : class
+Functions
+- `:add_frame()` -> returns `ui_widget_frame` class
+
+## ui_widget_frame : class
+Functions
+- `:show()` -> set up visibility to true to this frame (for all elements in this frame)
+- `:hide()` -> set up visibility  to false to this frame (for all elements in this frame)
+- `:jump()` -> menu jump, returns `menu_widget` class
+- `:space()` -> menu space, returns `menu_widget` class
+- `:same_line()` -> menu same line, returns `menu_widget` class
+- `:text(string text)` -> menu text, returns `menu_widget` class
+- `:button(string text, vector2 size, function callback)` -> menu button, returns `menu_widget` class
+- `:add_checkbox(string text, bool variable, function callback)` -> menu checkbox, returns `menu_widget` class
+- `:add_slider_int(string text, int variable, int min, int max, function callback)` -> menu slider int, returns `menu_widget` class
+- `:add_slider_float(string text, float variable, float min, float max, function callback)` -> menu slider float, returns `menu_widget` class
+- `:add_dropdown(string text, int variable, string items, function callback)` -> menu dropdown, returns `menu_widget` class
+- `:add_multi_dropdown(string text, luatable variable, string items, bool clear_last_element, bool only_one_element, function callback)` -> menu multi dropdown, returns `menu_widget` class
+- `:add_color_picker(string text, color variable, bool alpha_edit)` -> menu color picker, returns `menu_widget` class
+- `:add_keybind(string text, c_key_bind keybind, string keybind_name, function callback)` -> menu keybind, returns `menu_widget` class
+
+## menu_widget : class
+Functions
+- `:visible(bool visible)` -> set up visibility for this menu widget
+- `:get_bool()` -> returns bool
+- `:get_int()` -> returns int
+- `:get_float()` -> returns float
+- `:get_color()` -> returns `color` class
+- `:get_keybind()` -> returns `c_key_bind` class
+- `:get_vector_int()` -> returns luatable
+
+
+
 # [Change Log 25.11.2024]()
 
 # Classes
