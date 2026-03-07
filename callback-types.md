@@ -8,7 +8,7 @@
 
 - `game_event_listener` -> events: `player_say`, `player_spawn`, `round_start`, `player_death`, `player_hurt`, `bullet_impact`
 
-- `menu_render` -> 7th tab in menu aka `special tab` for lua elements
+- `menu_render` -> is deprecated (no longer available)
 
 - `paint_traverse` -> after original call & after esp
 
