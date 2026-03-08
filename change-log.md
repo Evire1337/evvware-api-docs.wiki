@@ -11,15 +11,19 @@ Functions
 
 - `:text(string text)` -> settings text
 
-- `:add_checkbox(string text, bool variable, function callback)` -> settings checkbox, returns `menu_widget` class
+- `:add_checkbox(string text, bool variable)` -> settings checkbox, returns `menu_widget` class
 
-- `:add_slider_int(string text, int variable, int min, int max, function callback)` -> settings slider int, returns `menu_widget` class
+- `:add_slider_int(string text, int variable, int min, int max)` -> settings slider int, returns `menu_widget` class
 
-- `:add_slider_float(string text, float variable, float min, float max, function callback)` -> settings slider float, returns `menu_widget` class
+- `:add_slider_float(string text, float variable, float min, float max)` -> settings slider float, returns `menu_widget` class
+
+- `:add_dropdown(string text, int variable, string items)` -> settings dropdown, returns `menu_widget` class
+
+- `:add_multi_dropdown(string text, luatable variable, string items, bool clear_last_element, bool only_one_element)` -> settings multi dropdown, returns `menu_widget` class
 
 - `:add_color_picker(string text, color variable, bool alpha_edit)` -> settings color picker, returns `menu_widget` class
 
-- `:add_keybind(string text, c_key_bind keybind, string keybind_name, function callback)` -> settings keybind, returns `menu_widget` class
+- `:add_keybind(string text, c_key_bind keybind, string keybind_name)` -> settings keybind, returns `menu_widget` class
 
 ## menu_widget : class
 Functions
