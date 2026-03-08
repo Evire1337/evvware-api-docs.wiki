@@ -1,3 +1,32 @@
+# [Change Log 08.03.2026]()
+
+# [Пожалуйста посмотрите последний showcase.lua что бы разобраться как происходит текущий рендер луа элементов в меню](https://github.com/Evire1337/evvware-api-docs/blob/main/showcase.lua)
+
+## ui_widget_frame : class
+Functions
+- `:add_checkbox_settings(string text, c_key_bind keybind, string keybind_name, function callback)` -> menu checkbox & settings, returns `ui_checkbox_settings` class
+
+## ui_checkbox_settings : class
+- `:jump()` -> settings jump
+
+- `:text(string text)` -> settings text
+
+- `:add_checkbox(string text, bool variable, function callback)` -> settings checkbox, returns `menu_widget` class
+
+- `:add_slider_int(string text, int variable, int min, int max, function callback)` -> settings slider int, returns `menu_widget` class
+
+- `:add_slider_float(string text, float variable, float min, float max, function callback)` -> settings slider float, returns `menu_widget` class
+
+- `:add_color_picker(string text, color variable, bool alpha_edit)` -> settings color picker, returns `menu_widget` class
+
+- `:add_keybind(string text, c_key_bind keybind, string keybind_name, function callback)` -> settings keybind, returns `menu_widget` class
+
+## menu_widget : class
+Functions
+- `:set_pos(float x, float y) -> custom position for this element in the menu
+
+
+
 # [Change Log 07.03.2026]()
 
 # [Пожалуйста посмотрите последний showcase.lua что бы разобраться как происходит текущий рендер луа элементов в меню](https://github.com/Evire1337/evvware-api-docs/blob/main/showcase.lua)
@@ -49,13 +78,13 @@ Functions
 
 - `:hide()` -> set up visibility  to false to this frame (for all elements in this frame)
 
-- `:jump()` -> menu jump, returns `menu_widget` class
+- `:jump()` -> menu jump
 
-- `:space()` -> menu space, returns `menu_widget` class
+- `:space()` -> menu space
 
-- `:same_line()` -> menu same line, returns `menu_widget` class
+- `:same_line()` -> menu same line
 
-- `:text(string text)` -> menu text, returns `menu_widget` class
+- `:text(string text)` -> menu text
 
 - `:button(string text, vector2 size, function callback)` -> menu button, returns `menu_widget` class
 
